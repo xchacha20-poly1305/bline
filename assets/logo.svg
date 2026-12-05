@@ -1,0 +1,115 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tile_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2433"/>
+      <stop offset="100%" stop-color="#11151F"/>
+    </linearGradient>
+    <linearGradient id="creature_body" x1="28" y1="22" x2="152" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="plank_grad" x1="18" y1="126" x2="162" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9DC1FF"/>
+      <stop offset="28%" stop-color="#FFD84D"/>
+      <stop offset="62%" stop-color="#5FD75F"/>
+      <stop offset="86%" stop-color="#FF9A3C"/>
+      <stop offset="100%" stop-color="#FF5C5C"/>
+    </linearGradient>
+    <clipPath id="plank_clip">
+      <path d="M18 117 L28 121 L21 127 L27 134 L17 141 L28 147 L63 145 L67 139 L72 146 L112 145 L117 141 L122 146 L154 147 L163 139 L155 133 L164 125 L155 119 L161 114 L128 115 L123 120 L118 115 L74 114 L69 119 L64 115 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded dark background tile -->
+  <rect x="4" y="4" width="172" height="172" rx="36" fill="url(#tile_bg)" stroke="#2E374B" stroke-width="3.5"/>
+
+  <!-- Dark mouth cavity behind the plank -->
+  <path d="M40 124 C46 94, 62 88, 90 88 C118 88, 134 94, 140 124 L132 146 C112 152, 68 152, 48 146 Z" fill="#0B0E16"/>
+
+  <!-- Colorful rotting wooden plank being chomped -->
+  <g transform="rotate(-2 90 130)">
+    <g clip-path="url(#plank_clip)">
+      <rect x="14" y="110" width="152" height="42" fill="url(#plank_grad)"/>
+      <rect x="14" y="138" width="152" height="14" fill="#000000" fill-opacity="0.22"/>
+      <!-- Wood grain streaks -->
+      <path d="M22 123 Q55 119 92 124 T158 122" stroke="#1E1B2E" stroke-opacity="0.28" stroke-width="2" fill="none"/>
+      <path d="M20 132 Q62 136 104 130 T160 134" stroke="#1E1B2E" stroke-opacity="0.25" stroke-width="1.8" fill="none"/>
+      <path d="M26 141 Q70 138 115 142 T154 140" stroke="#1E1B2E" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+      <!-- Rot holes / wood knots -->
+      <ellipse cx="42" cy="130" rx="5.5" ry="3.2" fill="#23192D" fill-opacity="0.55"/>
+      <ellipse cx="136" cy="128" rx="4.5" ry="2.8" fill="#23192D" fill-opacity="0.5"/>
+      <circle cx="96" cy="136" r="2.6" fill="#23192D" fill-opacity="0.45"/>
+    </g>
+    <path d="M18 117 L28 121 L21 127 L27 134 L17 141 L28 147 L63 145 L67 139 L72 146 L112 145 L117 141 L122 146 L154 147 L163 139 L155 133 L164 125 L155 119 L161 114 L128 115 L123 120 L118 115 L74 114 L69 119 L64 115 Z" stroke="#181C26" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+    <!-- Cracks radiating from the bite -->
+    <path d="M69 119 L72 129 L67 135" stroke="#1B1526" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M123 120 L120 128 L125 134" stroke="#1B1526" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Cute little teeth tucked cleanly under the upper lip arch -->
+  <g>
+    <!-- Left cat fang -->
+    <path d="M56 107 Q61 122 65 124 Q69 112 72 100 Z" fill="#FFFFFF" stroke="#141824" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Left-center little tooth -->
+    <rect x="74" y="95" width="14" height="20" rx="4" fill="#F8FAFC" stroke="#141824" stroke-width="2.2"/>
+    <!-- Right-center little tooth -->
+    <rect x="92" y="95" width="14" height="20" rx="4" fill="#F8FAFC" stroke="#141824" stroke-width="2.2"/>
+    <!-- Right cat fang -->
+    <path d="M108 100 Q111 112 115 124 Q119 122 124 107 Z" fill="#FFFFFF" stroke="#141824" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Cute cat-eared arch body -->
+  <path d="M28 122
+           C29 88, 36 62, 44 48
+           C42 32, 46 19, 54 19
+           C61 19, 69 29, 75 36
+           C80 34, 85 33, 90 33
+           C95 33, 100 34, 105 36
+           C111 29, 119 19, 126 19
+           C134 19, 138 32, 136 48
+           C144 62, 151 88, 152 122
+           C152 132, 142 134, 134 126
+           C124 116, 120 98, 90 98
+           C60 98, 56 116, 46 126
+           C38 134, 28 132, 28 122 Z"
+        fill="url(#creature_body)" stroke="#141824" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Soft pink inner cat ears -->
+  <path d="M49 44 C48 34, 50 27, 54 27 C58 27, 63 33, 67 39 C60 40, 54 42, 49 44 Z" fill="#FBCFE8" fill-opacity="0.88"/>
+  <path d="M131 44 C132 34, 130 27, 126 27 C122 27, 117 33, 113 39 C120 40, 126 42, 131 44 Z" fill="#FBCFE8" fill-opacity="0.88"/>
+
+  <!-- Lower little teeth peeking up under the plank -->
+  <path d="M62 144 Q66 135 71 144 Z" fill="#F1F5F9" stroke="#141824" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M109 144 Q114 135 118 144 Z" fill="#F1F5F9" stroke="#141824" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Big sparkly kawaii eyes -->
+  <!-- Left eye -->
+  <circle cx="67" cy="69" r="13" fill="#141824"/>
+  <circle cx="71.5" cy="64.5" r="4.8" fill="#FFFFFF"/>
+  <circle cx="62.5" cy="74" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Right eye -->
+  <circle cx="113" cy="69" r="13" fill="#141824"/>
+  <circle cx="117.5" cy="64.5" r="4.8" fill="#FFFFFF"/>
+  <circle cx="108.5" cy="74" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Rosy cheek blushes -->
+  <ellipse cx="52" cy="83" rx="8.5" ry="4.8" fill="#FB7185" fill-opacity="0.5"/>
+  <ellipse cx="128" cy="83" rx="8.5" ry="4.8" fill="#FB7185" fill-opacity="0.5"/>
+
+  <!-- Cute tiny pink cat nose -->
+  <path d="M85.5 78 Q90 75 94.5 78 Q92.5 83.5 90 84 Q87.5 83.5 85.5 78 Z" fill="#F472B6" stroke="#141824" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Subtle cute whiskers -->
+  <path d="M36 77 L46 79" stroke="#141824" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M35 85 L45 85" stroke="#141824" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M144 77 L134 79" stroke="#141824" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M145 85 L135 85" stroke="#141824" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.65"/>
+
+  <!-- Flying tiny wood splinters from the bite -->
+  <polygon points="36,154 44,151 41,158" fill="#FFD84D"/>
+  <polygon points="140,152 149,156 142,159" fill="#FF9A3C"/>
+  <rect x="86" y="154" width="8" height="3.5" rx="1.5" transform="rotate(14 86 154)" fill="#5FD75F"/>
+</svg>

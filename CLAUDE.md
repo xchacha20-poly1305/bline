@@ -10,6 +10,8 @@ There is no package.json or build step; the engine compiles `hooks/register.tsx`
 
 - `claude plugin validate .` — reads the manifest, the state contract and the hooks module the way the engine does, and lists the hooks, `$` calls and state keys it found.
 - `claude plugin test .` — runs `tests/*.test.tsx` against the engine's test kit (`claude-code/testing`).
+- `agy plugin validate .` — validates the Antigravity plugin manifest (`.antigravity-plugin/plugin.json`) and root `hooks.json`.
+- `node --test tests/antigravity.test.mjs` — runs the Node unit tests for `scripts/statusline.mjs` and `scripts/ensure-statusline.mjs`.
 - `claude --plugin-dir .` — starts a session with the working copy loaded; it hot-reloads on edits. If `bline@anrong-plugins` is also installed, disable it first so two copies don't both hook `PromptHint`.
 - Type-check: `tsconfig.json` extends `./.claude-plugin/types/tsconfig.json`, which the engine writes (with the API declarations) only once it has loaded the folder, e.g. via `--plugin-dir`. Then `npx -p typescript tsc -p .`. The `.claude-plugin/types/` folder is generated: don't commit it.
 

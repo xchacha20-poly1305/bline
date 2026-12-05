@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bline",
+  "displayName": "bline",
+  "version": "0.2.0",
+  "description": "Shows the model, its effort and the context window fill on the status line",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "xchacha20-poly1305"
+  },
+  "repository": "https://github.com/xchacha20-poly1305/bline",
+  "license": "MIT"
+}
