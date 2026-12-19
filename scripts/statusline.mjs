@@ -20,6 +20,7 @@ const MODEL_FAMILIES = [
   { part: 'argon', color: '#89DDFF', emoji: '🫧', emojiWidth: 2 },
   { part: 'carbon', color: '#B0BEC5', emoji: '💎', emojiWidth: 2 },
   { part: 'hydrogen', color: '#7FDBFF', emoji: '💧', emojiWidth: 2 },
+  { part: 'helium', color: '#FF8FA3', emoji: '🎈', emojiWidth: 2 },
   { part: 'pro', color: '#7AA2F7', emoji: '🌟', emojiWidth: 2 },
   { part: 'flash', color: '#FFD84D', emoji: '⚡', emojiWidth: 2 },
   { part: 'gemini', color: '#8AB4F8', emoji: '✦', emojiWidth: 1 },

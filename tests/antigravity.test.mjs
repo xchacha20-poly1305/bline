@@ -134,10 +134,11 @@ describe('modelFamily', () => {
   it('matches Claude and Gemini sub-families and fallback', () => {
     assert.equal(modelFamily('Opus 5.5')?.emoji, '🐱')
     assert.equal(modelFamily('Sonnet 5.5')?.emoji, '🎵')
-    assert.equal(modelFamily('Gemini 4 Neon')?.emoji, '✨')
+    assert.equal(modelFamily('Gemini 4 Neon')?.emoji, '🔮')
     assert.equal(modelFamily('Gemini 4 Argon')?.emoji, '🫧')
     assert.equal(modelFamily('Gemini 4 Carbon')?.emoji, '💎')
     assert.equal(modelFamily('Gemini 4 Hydrogen')?.emoji, '💧')
+    assert.equal(modelFamily('Gemini Helium')?.emoji, '🎈')
     assert.equal(modelFamily('Gemini 3 Pro')?.emoji, '🌟')
     assert.equal(modelFamily('Gemini 3 Flash')?.emoji, '⚡')
     assert.equal(modelFamily('Gemini Experimental')?.emoji, '✦')
@@ -222,8 +223,8 @@ describe('renderStatusLine', () => {
       assert.ok(line.includes(expectedAnsi))
       const plain = stripAnsi(line)
       assert.ok(plain.endsWith(`${mode}  ███░░░░░░░░░░░ (20% of 1M)`))
-      // ✨ is a BMP char (length 1) with visual width 2, so plain.length + 1 === 90
-      assert.equal(plain.length + 1, 90)
+      // 🔮 is a surrogate pair (length 2) and occupies 2 terminal columns, so plain.length === 90
+      assert.equal(plain.length, 90)
     }
   })
 
@@ -241,7 +242,7 @@ describe('renderStatusLine', () => {
         encoding: 'utf8',
       })
       const plain = stripAnsi(output.trimEnd())
-      assert.ok(plain.startsWith('✨ Gemini 4 Neon (high)'))
+      assert.ok(plain.startsWith('🔮 Gemini 4 Neon (high)'))
       assert.ok(plain.endsWith('████░░░░░░░░░░ (25% of 1M)'))
     } finally {
       rmSync(tmpDir, { recursive: true, force: true })
